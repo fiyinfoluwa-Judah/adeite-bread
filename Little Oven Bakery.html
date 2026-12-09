@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Little Oven Bakery</title>
+<meta name="claude:search" content="A simple one-page website for Little Oven Bakery, a small neighborhood bakery. Shows a welcome section, a menu of breads, pastries and drinks with prices, opening hours and contact details. Light blue and butter yellow design, also called a bakery landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#eaf2f8; --ink:#14213d; --butter:#f6c945; --butter-ink:#14213d; --rose:#c2456a; --line:#b9cddd;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a2e; --ink:#eaf2f8; --butter:#f6c945; --butter-ink:#14213d; --rose:#f08aa7; --line:#2b3d5c;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1a2e; --ink:#eaf2f8; --butter:#f6c945; --butter-ink:#14213d; --rose:#f08aa7; --line:#2b3d5c;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.6;font-size:1.0625rem}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;font-weight:500}
+nav .logo{font-family:"DM Serif Display",Georgia,serif;font-size:1.4rem}
+nav a{text-decoration:none;margin-left:1.25rem}
+nav a:hover{text-decoration:underline}
+.hero{background:var(--butter);color:var(--butter-ink);border-radius:28px;padding:3.5rem 2rem 3rem;margin-top:.5rem}
+.hero h1{font-size:clamp(3rem,11vw,5.5rem);max-width:9ch}
+.hero p{max-width:34ch;margin:1.25rem 0 1.75rem;font-size:1.15rem}
+.btn{display:inline-block;background:var(--butter-ink);color:var(--butter);padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:700}
+.btn:hover{background:var(--rose);color:#fff}
+section{padding:4rem 0 0}
+h2{font-size:2.4rem;margin-bottom:1.5rem}
+.menu{list-style:none;margin:0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:.75rem;padding:.7rem 0;border-bottom:1px dashed var(--line)}
+.menu .name{font-weight:700}
+.menu .note{opacity:.75;font-size:.95rem}
+.menu .price{margin-left:auto;font-weight:500;white-space:nowrap}
+.menu .item{flex:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media (max-width:600px){.two{grid-template-columns:1fr}.hero{padding:2.5rem 1.5rem}}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:.45rem 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right}
+footer{margin-top:5rem;padding:2rem 0 3rem;border-top:1px solid var(--line);font-size:.95rem;opacity:.8}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <span class="logo">Little Oven</span>
+    <div><a href="#menu">Menu</a><a href="#visit">Visit</a></div>
+  </nav>
+
+  <header class="hero">
+    <h1>Fresh bread, baked every morning.</h1>
+    <p>A small neighborhood bakery making loaves, pastries and cakes by hand, from scratch.</p>
+    <a class="btn" href="#menu">See the menu</a>
+  </header>
+
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="two">
+      <div>
+        <h3 style="margin:0 0 .5rem;color:var(--rose)">Bread</h3>
+        <ul class="menu">
+          <li><span class="item"><span class="name">Sourdough loaf</span><br><span class="note">Slow-fermented, crisp crust</span></span><span class="price">₦4,500</span></li>
+          <li><span class="item"><span class="name">Whole wheat sandwich loaf</span><br><span class="note">Soft and sliceable</span></span><span class="price">₦3,000</span></li>
+          <li><span class="item"><span class="name">Baguette</span><br><span class="note">Baked fresh each morning</span></span><span class="price">₦1,500</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin:0 0 .5rem;color:var(--rose)">Pastries</h3>
+        <ul class="menu">
+          <li><span class="item"><span class="name">Butter croissant</span><br><span class="note">Flaky, 27 layers</span></span><span class="price">₦1,800</span></li>
+          <li><span class="item"><span class="name">Cinnamon roll</span><br><span class="note">Cream cheese glaze</span></span><span class="price">₦2,000</span></li>
+          <li><span class="item"><span class="name">Chocolate chip cookie</span><br><span class="note">Sea salt on top</span></span><span class="price">₦1,000</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <h2>Visit us</h2>
+    <div class="two">
+      <div>
+        <p style="margin-top:0">12 Baker Street<br>Your Town<br><br>
+        <a href="mailto:hello@littleoven.example">hello@littleoven.example</a><br>
+        0801 234 5678</p>
+        <p>Custom cakes? Order at least three days ahead.</p>
+      </div>
+      <table class="hours" aria-label="Opening hours">
+        <tr><td>Monday to Friday</td><td>7am to 5pm</td></tr>
+        <tr><td>Saturday</td><td>8am to 4pm</td></tr>
+        <tr><td>Sunday</td><td>8am to 1pm</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>© 2026 Little Oven Bakery. We sell out early, so come by in the morning.</footer>
+</div>
+</body>
+</html>
